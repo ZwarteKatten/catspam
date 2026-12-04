@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-ssr
+.cat-sheet
+cat-sheet.jpg
+*.local
+.DS_Store
